@@ -1,0 +1,6 @@
+Problema C — períodos de manutenção (branch-and-bound)
+Número mínimo de períodos de manutenção: 3
+Período 1: Arts et Métiers, Barbès-Rochechouart, Champs-Élysées Clemenceau, Charles de Gaulle-Étoile, Châtelet, Denfert-Rochereau, Gallieni, Havre-Caumartin, Nation, Pasteur, Place de Clichy, Pont de Levallois-Bécon, Pont de Sèvres, Porte de Clignancourt
+Período 2: Bercy, Château de Vincennes, Concorde, Franklin D. Roosevelt, Gare de Lyon, La Défense, Mairie de Montreuil, Marcadet-Poissonniers, Montparnasse-Bienvenüe, Pigalle, Porte Dauphine, Porte d'Orléans, Père Lachaise, Strasbourg-Saint-Denis, Villiers
+Período 3: Belleville, Hôtel de Ville, Miromesnil, Réaumur-Sébastopol, République, Saint-Lazare, Trocadéro
+Tempo: 0.000608 s (0.608 ms) | atribuições testadas: 137

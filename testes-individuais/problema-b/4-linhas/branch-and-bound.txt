@@ -1,0 +1,4 @@
+Problema B — guichês (branch-and-bound)
+Número mínimo de guichês: 10
+Estações: Barbès-Rochechouart, Champs-Élysées Clemenceau, Charles de Gaulle-Étoile, Châtelet, Denfert-Rochereau, Marcadet-Poissonniers, Nation, Père Lachaise, Réaumur-Sébastopol, Villiers
+Tempo: 0.972516 s (972.516 ms) | combinações testadas: 109451

@@ -1,0 +1,83 @@
+Linha1 amarela 9
+La_Défense Charles_de_Gaulle-Étoile
+Charles_de_Gaulle-Étoile Franklin_D._Roosevelt
+Franklin_D._Roosevelt Champs-Élysées_Clemenceau
+Champs-Élysées_Clemenceau Concorde
+Concorde Châtelet
+Châtelet Hôtel_de_Ville
+Hôtel_de_Ville Gare_de_Lyon
+Gare_de_Lyon Nation
+Nation Château_de_Vincennes
+Linha2 azul 8
+Porte_Dauphine Charles_de_Gaulle-Étoile
+Charles_de_Gaulle-Étoile Villiers
+Villiers Place_de_Clichy
+Place_de_Clichy Pigalle
+Pigalle Barbès-Rochechouart
+Barbès-Rochechouart Belleville
+Belleville Père_Lachaise
+Père_Lachaise Nation
+Linha3 verde_oliva 8
+Pont_de_Levallois-Bécon Villiers
+Villiers Saint-Lazare
+Saint-Lazare Havre-Caumartin
+Havre-Caumartin Réaumur-Sébastopol
+Réaumur-Sébastopol Arts_et_Métiers
+Arts_et_Métiers République
+République Père_Lachaise
+Père_Lachaise Gallieni
+Linha4 magenta 8
+Porte_de_Clignancourt Marcadet-Poissonniers
+Marcadet-Poissonniers Barbès-Rochechouart
+Barbès-Rochechouart Strasbourg-Saint-Denis
+Strasbourg-Saint-Denis Réaumur-Sébastopol
+Réaumur-Sébastopol Châtelet
+Châtelet Montparnasse-Bienvenüe
+Montparnasse-Bienvenüe Denfert-Rochereau
+Denfert-Rochereau Porte_d'Orléans
+Linha6 verde_clara 6
+Charles_de_Gaulle-Étoile Trocadéro
+Trocadéro Pasteur
+Pasteur Montparnasse-Bienvenüe
+Montparnasse-Bienvenüe Denfert-Rochereau
+Denfert-Rochereau Bercy
+Bercy Nation
+Linha9 oliva 8
+Pont_de_Sèvres Trocadéro
+Trocadéro Franklin_D._Roosevelt
+Franklin_D._Roosevelt Miromesnil
+Miromesnil Havre-Caumartin
+Havre-Caumartin Strasbourg-Saint-Denis
+Strasbourg-Saint-Denis République
+République Nation
+Nation Mairie_de_Montreuil
+Linha11 marrom 5
+Châtelet Hôtel_de_Ville
+Hôtel_de_Ville Arts_et_Métiers
+Arts_et_Métiers République
+République Belleville
+Belleville Mairie_des_Lilas
+Linha12 verde 8
+Mairie_d'Issy Pasteur
+Pasteur Montparnasse-Bienvenüe
+Montparnasse-Bienvenüe Concorde
+Concorde Madeleine
+Madeleine Saint-Lazare
+Saint-Lazare Pigalle
+Pigalle Marcadet-Poissonniers
+Marcadet-Poissonniers Porte_de_la_Chapelle
+Linha13 azul_claro 8
+Gabriel_Péri La_Fourche
+La_Fourche Place_de_Clichy
+Place_de_Clichy Saint-Lazare
+Saint-Lazare Miromesnil
+Miromesnil Champs-Élysées_Clemenceau
+Champs-Élysées_Clemenceau Montparnasse-Bienvenüe
+Montparnasse-Bienvenüe Châtillon-Montrouge
+Saint-Denis-Université La_Fourche
+Linha14 roxa 5
+Saint-Lazare Madeleine
+Madeleine Châtelet
+Châtelet Gare_de_Lyon
+Gare_de_Lyon Bercy
+Bercy Olympiades

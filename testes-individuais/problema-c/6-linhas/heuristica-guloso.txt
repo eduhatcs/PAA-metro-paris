@@ -1,0 +1,7 @@
+Problema C — períodos de manutenção (heurística gulosa)
+Períodos encontrados pela heurística (não garante o mínimo): 4
+Período 1: Arts et Métiers, Barbès-Rochechouart, Champs-Élysées Clemenceau, Charles de Gaulle-Étoile, Châtelet, Denfert-Rochereau, Gallieni, Havre-Caumartin, Nation, Pasteur, Place de Clichy, Pont de Levallois-Bécon, Pont de Sèvres, Porte de Clignancourt
+Período 2: Bercy, Château de Vincennes, Concorde, Franklin D. Roosevelt, Gare de Lyon, La Défense, Mairie de Montreuil, Marcadet-Poissonniers, Montparnasse-Bienvenüe, Pigalle, Porte Dauphine, Porte d'Orléans, Père Lachaise, Réaumur-Sébastopol, Villiers
+Período 3: Belleville, Hôtel de Ville, Miromesnil, République, Saint-Lazare, Trocadéro
+Período 4: Strasbourg-Saint-Denis
+Tempo: 0.000097 s (0.097 ms) | atribuições testadas: 36

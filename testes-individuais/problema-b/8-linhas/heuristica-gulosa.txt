@@ -1,0 +1,4 @@
+Problema B — guichês (heurística gulosa)
+Número mínimo de guichês: 14
+Estações: Arts et Métiers, Barbès-Rochechouart, Belleville, Charles de Gaulle-Étoile, Châtelet, Concorde, Denfert-Rochereau, Gallieni, Havre-Caumartin, Mairie d'Issy, Marcadet-Poissonniers, Nation, Pont de Sèvres, Villiers
+Tempo: 0.000275 s (0.275 ms) | combinações testadas: 560
